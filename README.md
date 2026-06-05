@@ -137,4 +137,4 @@ All routes are mounted directly on `/tasks`:
    ```bash
    npm run dev
    ```
-4. Open your web browser to **[http://localhost:5173](http://localhost:5173)** to interact with the dashboard.
+
